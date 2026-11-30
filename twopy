@@ -1,0 +1,14 @@
+
+# Python Program to Add Two Numbers With User Input
+
+# Step 1: Read the first number
+num1 = int(input("Enter the first number: "))
+
+# Step 2: Read the second number
+num2 = int(input("Enter the second number: "))
+
+# Step 3: Add two numbers
+sum = num1 + num2
+
+# Step 4: Display the result
+print("The sum of two numbers is:", sum)
